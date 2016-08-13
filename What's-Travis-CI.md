@@ -8,3 +8,5 @@ It eventually runs the commands run in `.travis.yml`, i.e.:
 
     script:
     - ./gradlew build
+
+We get an email notification if it fails. The fun button on in `README.md` also changes to red.
